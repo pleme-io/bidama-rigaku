@@ -1,3 +1,4 @@
 package("bidama-rigaku", "0.1.0")
 
 packages("bidamas")
+coverage("gen/test-beside.b")
